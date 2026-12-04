@@ -15,6 +15,9 @@ A form collects information from users and can send it to a server.
 </form>
 ```
 
+### Output
+A form appears with a Full name field, an Email field, and a Send button. The browser checks that required fields are filled and that the email has a valid format before submitting. A working server endpoint is needed to process the submitted data.
+
 - `action`: destination for submitted data.
 - `method`: commonly `get` or `post`.
 - `name`: key used when the value is submitted.
@@ -44,6 +47,9 @@ Connect a label to its input using matching `for` and `id` values.
 <input id="username" name="username" type="text">
 ```
 
+### Output
+The browser shows the label **Username** and a text input. Clicking the label focuses the input.
+
 ## 4. Select and textarea
 ```html
 <label for="city">City</label>
@@ -56,6 +62,9 @@ Connect a label to its input using matching `for` and `id` values.
 <textarea id="message" name="message" rows="4"></textarea>
 ```
 
+### Output
+A dropdown lets the user choose Quetta or Karachi. A multi-line text box appears for the message.
+
 ## 5. Group related controls
 ```html
 <fieldset>
@@ -64,6 +73,9 @@ Connect a label to its input using matching `for` and `id` values.
   <label><input type="radio" name="contact" value="phone"> Phone</label>
 </fieldset>
 ```
+
+### Output
+A bordered group appears with the heading **Choose a contact method** and two radio choices: Email and Phone. Only one option in this group can be selected at a time.
 
 ## 6. Validation attributes
 - `required`: value is required.
