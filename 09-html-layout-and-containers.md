@@ -20,12 +20,18 @@ Use `<div>` as a generic block container when no semantic element fits.
 </div>
 ```
 
+### Output
+The browser displays a block containing the heading **Card title** and the paragraph **Card description.** Its visual card design depends on CSS.
+
 ## 4. The span element
 Use `<span>` as a generic inline container.
 
 ```html
 <p>This word is <span class="highlight">highlighted</span>.</p>
 ```
+
+### Output
+The sentence appears as one paragraph. The word **highlighted** can receive separate styling from CSS using the `highlight` class.
 
 ## 5. Example page structure
 ```html
@@ -40,6 +46,9 @@ Use `<span>` as a generic inline container.
 </main>
 <footer>Site footer</footer>
 ```
+
+### Output
+The browser displays the site header, navigation area, main section with its paragraph, related information, and site footer in document order. CSS can arrange them into columns or other layouts.
 
 ## Remember
 HTML defines the content structure. CSS properties such as `display`, `flex`, `grid`, `margin`, and `padding` control the visual layout.
