@@ -1,6 +1,6 @@
 # HTML Notes
 
-> A structured, beginner-friendly guide to HTML, with clear explanations, examples, and revision points.
+> A structured, beginner-friendly guide to HTML, with clear explanations, code examples, and browser outputs.
 
 ## Learning roadmap
 
@@ -19,7 +19,7 @@
 | 11 | Entities and special characters | [11-entities-and-special-characters.md](11-entities-and-special-characters.md) |
 | 12 | Metadata, SEO and best practices | [12-metadata-seo-and-best-practices.md](12-metadata-seo-and-best-practices.md) |
 
-## Study method
-Read the numbered notes in order, type the examples into a practice page, change values, and observe the result.
+## Note format
+Each topic includes easy explanations, code examples, and an **Output** section describing what the browser displays or does.
 
 **Remember:** HTML gives a page structure, CSS styles it, and JavaScript adds behavior.
