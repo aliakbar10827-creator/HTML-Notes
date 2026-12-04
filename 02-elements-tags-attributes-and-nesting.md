@@ -51,10 +51,55 @@ Elements can contain other elements. Close them in the reverse order in which th
 ### Output
 The browser displays the heading **About me** and the sentence **I am learning HTML.** The word **HTML** appears in bold.
 
-## 5. Parent, child and sibling
-- **Parent:** directly contains another element.
-- **Child:** directly inside another element.
-- **Sibling:** shares the same parent with another element.
+## 5. Parent, Child and Sibling
+
+These terms describe the relationship between HTML elements.
+
+### A. Parent
+A **parent** is an element that directly contains another element.
+
+```html
+<div>
+  <p>This is a paragraph.</p>
+</div>
+```
+
+### Output
+The `div` contains the paragraph. So, **div is the parent** of the `p` element.
+
+### B. Child
+A **child** is an element placed directly inside another element.
+
+```html
+<ul>
+  <li>Apple</li>
+  <li>Mango</li>
+</ul>
+```
+
+### Output
+The browser displays a bulleted list containing Apple and Mango. Both `li` elements are **children** of the `ul` element.
+
+### C. Sibling
+**Siblings** are elements that have the same parent.
+
+```html
+<div>
+  <h2>My Skills</h2>
+  <p>I know HTML and CSS.</p>
+</div>
+```
+
+### Output
+The browser displays the heading **My Skills** and the paragraph **I know HTML and CSS.** Both `h2` and `p` have the same `div` parent, so they are **siblings**.
+
+### Easy way to remember
+
+| Relationship | Meaning | Example |
+|---|---|---|
+| Parent | Contains another element directly | `div` is parent of `p` |
+| Child | Is directly inside another element | `p` is child of `div` |
+| Sibling | Has the same parent as another element | `h2` and `p` inside one `div` |
 
 ## 6. Global attributes
 Common global attributes include `id`, `class`, `title`, `lang`, `hidden`, `tabindex`, and `data-*`.
