@@ -2,17 +2,51 @@
 
 ## 1. Global attributes
 
-| Attribute | Use |
-|---|---|
-| `id` | Unique identifier |
-| `class` | Reusable group name |
-| `title` | Advisory information |
-| `lang` | Language of content |
-| `hidden` | Hides content from normal rendering |
-| `tabindex` | Controls keyboard focus behavior |
-| `data-*` | Custom data for scripts |
+**Global attributes** are attributes that can be used on most HTML elements.
+
+| Attribute | Use | Example |
+|---|---|---|
+| `id` | Unique identifier | `id="header"` |
+| `class` | Reusable group name | `class="card"` |
+| `title` | Extra advisory information | `title="More information"` |
+| `lang` | Language of content | `lang="en"` |
+| `hidden` | Hides an element | `hidden` |
+| `tabindex` | Controls keyboard focus order | `tabindex="0"` |
+| `data-*` | Custom data for scripts | `data-product-id="42"` |
+
+### Example of global attributes
+
+```html
+<html lang="en">
+<body>
+  <h1 id="page-title" class="main-heading" title="Welcome heading">
+    My Website
+  </h1>
+
+  <p hidden>This text is hidden.</p>
+
+  <button tabindex="0" data-product-id="42">
+    View product
+  </button>
+</body>
+</html>
+```
+
+### Output
+- The document language is set to English.
+- A heading displays **My Website**.
+- The paragraph is hidden and does not appear.
+- A **View product** button appears. It can receive keyboard focus, and it stores the custom product ID `42`.
+
+### Important points
+- Use a different `id` for each element that needs an ID on the same page.
+- The same `class` can be used on many elements.
+- The `title` attribute can provide extra information, but it should not replace visible instructions or accessible labels.
+- Use `tabindex="0"` to make a non-interactive element focusable only when there is a good reason. Prefer native buttons and links for interactive actions.
+- JavaScript can read `data-*` values using the element's `dataset` property.
 
 ## 2. Custom data attributes
+
 ```html
 <button data-product-id="42">View product</button>
 ```
