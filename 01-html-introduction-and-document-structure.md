@@ -26,7 +26,9 @@ HTML describes headings, paragraphs, links, images, lists, tables, forms, and pa
 ```
 
 ### Output
-The browser tab shows **My First Webpage**. The page displays a large heading, **Hello, world!**, followed by the paragraph, **Welcome to my first webpage.**
+
+<h1>Hello, world!</h1>
+<p>Welcome to my first webpage.</p>
 
 ## 3. Explanation of the structure
 
@@ -49,7 +51,8 @@ Comments are developer notes and are not displayed as normal page content.
 ```
 
 ### Output
-The browser displays **My Website** as a heading. The comment is not visible on the webpage.
+
+<h1>My Website</h1>
 
 ## 5. What is the DOM?
 The browser reads HTML and builds a tree-like representation called the **Document Object Model (DOM)**. JavaScript can use the DOM to access and change page elements.
