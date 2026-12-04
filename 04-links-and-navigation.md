@@ -7,6 +7,9 @@ The `<a>` element creates a hyperlink. Its `href` attribute specifies the destin
 <a href="https://example.com">Visit Example</a>
 ```
 
+### Output
+The words **Visit Example** appear as a clickable link. Clicking it opens the example.com website.
+
 ## 2. Different link destinations
 ```html
 <!-- Another page -->
@@ -21,12 +24,19 @@ The `<a>` element creates a hyperlink. Its `href` attribute specifies the destin
 <a href="tel:+1234567890">Call us</a>
 ```
 
+### Output
+The page shows four links: **About**, **Go to Contact**, **Send email**, and **Call us**. They open the linked page, jump to the Contact section, open an email app, or start a phone-call action when supported.
+
 ## 3. Open in a new tab
 ```html
 <a href="https://example.com" target="_blank" rel="noopener noreferrer">
   Open Example in a new tab
 </a>
 ```
+
+### Output
+Clicking the link opens example.com in a new browser tab.
+
 Use `rel="noopener noreferrer"` with `target="_blank"` as a safe default.
 
 ## 4. Navigation menu
@@ -40,11 +50,14 @@ Use `<nav>` to group major navigation links.
 </nav>
 ```
 
+### Output
+A navigation area displays three clickable links: **Home**, **About**, and **Contact**.
+
 ## 5. Useful attributes
 - `href`: destination.
 - `target`: where to open the destination.
 - `rel`: relationship and security hints.
 - `download`: suggests downloading a linked resource.
 
-## Best practices
+## Good coding habits
 Write descriptive link text, check that destinations work, and use a button for an action rather than pretending an action is navigation.
