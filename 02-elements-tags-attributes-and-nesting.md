@@ -78,6 +78,8 @@ A **child** is an element placed directly inside another element.
 ```
 
 ### Output
+. Apple
+. Mango
 The browser displays a bulleted list containing Apple and Mango. Both `li` elements are **children** of the `ul` element.
 
 ### C. Sibling
