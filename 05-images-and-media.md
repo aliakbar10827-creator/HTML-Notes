@@ -8,7 +8,8 @@ Use `<img>` to display an image.
 ```
 
 ### Output
-The browser displays the nature image at the specified dimensions if the file exists. The alternative text is available to screen readers and may appear if the image cannot load.
+
+<img src="images/nature.jpg" alt="Green trees beside a lake" width="600" height="400">
 
 - `src`: image path or URL.
 - `alt`: text alternative.
@@ -29,7 +30,11 @@ Write useful `alt` text when an image communicates information. For a purely dec
 ```
 
 ### Output
-The browser displays the mountain image with the caption **A mountain during winter.** underneath it.
+
+<figure>
+  <img src="mountain.jpg" alt="Snow-covered mountain">
+  <figcaption>A mountain during winter.</figcaption>
+</figure>
 
 ## 4. Audio
 ```html
@@ -40,7 +45,11 @@ The browser displays the mountain image with the caption **A mountain during win
 ```
 
 ### Output
-An audio player with playback controls appears. The audio plays when the user presses Play and the file is available.
+
+<audio controls>
+  <source src="audio.mp3" type="audio/mpeg">
+  Your browser does not support audio.
+</audio>
 
 ## 5. Video
 ```html
@@ -51,7 +60,11 @@ An audio player with playback controls appears. The audio plays when the user pr
 ```
 
 ### Output
-A video player appears with controls and a preview image. The video plays when the user presses Play and the file is supported and available.
+
+<video controls width="640" poster="preview.jpg">
+  <source src="video.mp4" type="video/mp4">
+  Your browser does not support video.
+</video>
 
 Add captions for spoken video content when appropriate.
 
@@ -63,7 +76,8 @@ An iframe embeds another page or resource.
 ```
 
 ### Output
-A 600-by-400 area appears containing example.com, if the website allows itself to be embedded.
+
+<iframe src="https://example.com" title="Example website" width="600" height="400"></iframe>
 
 Use a descriptive title and embed only trusted content.
 
