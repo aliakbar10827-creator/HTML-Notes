@@ -102,7 +102,48 @@ The browser displays the heading **My Skills** and the paragraph **I know HTML a
 | Sibling | Has the same parent as another element | `h2` and `p` inside one `div` |
 
 ## 6. Global attributes
-Common global attributes include `id`, `class`, `title`, `lang`, `hidden`, `tabindex`, and `data-*`.
+
+**Global attributes** are attributes that can be used on most HTML elements.
+
+| Attribute | Use |
+|---|---|
+| `id` | Gives an element a unique identifier |
+| `class` | Gives elements a reusable group name |
+| `title` | Provides extra advisory information |
+| `lang` | Specifies the language of content |
+| `hidden` | Hides an element |
+| `tabindex` | Controls keyboard focus order |
+| `data-*` | Stores custom data for scripts |
+
+### Example of global attributes
+
+```html
+<html lang="en">
+<body>
+  <h1 id="main-title" class="heading" title="Main page heading">
+    Welcome
+  </h1>
+
+  <p hidden>This paragraph is hidden.</p>
+
+  <button tabindex="0" data-user-id="25">
+    View user
+  </button>
+</body>
+</html>
+```
+
+### Output
+- The page language is set to English using `lang="en"`.
+- The heading displays **Welcome**. It has an ID, a class, and extra title information.
+- The paragraph is hidden and does not appear on the page.
+- The **View user** button can receive keyboard focus. It also stores the custom value `25` in `data-user-id`.
+
+### Remember
+- An `id` should be unique on a page.
+- A `class` can be used on many elements.
+- `data-*` values are not displayed automatically; JavaScript can read them.
+- Use `tabindex` carefully so keyboard navigation stays logical.
 
 ## Good coding habits
 Use lowercase tag names, quote attribute values, keep IDs unique, and nest elements correctly.
