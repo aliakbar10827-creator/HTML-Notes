@@ -13,6 +13,9 @@ Metadata is information about a webpage. It is placed inside the `<head>` elemen
 </head>
 ```
 
+### Output
+The browser tab shows **HTML Notes for Beginners**. The description is page metadata and is not displayed as normal webpage text. The linked CSS file styles the page if it exists.
+
 ## 2. Important metadata
 - Character encoding helps display text correctly.
 - Viewport metadata helps pages adapt to mobile screens.
@@ -24,6 +27,10 @@ Metadata is information about a webpage. It is placed inside the `<head>` elemen
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>
 ```
+
+### Output
+The browser loads the external stylesheet to style the page. It downloads the JavaScript file and runs the deferred script after HTML parsing is complete, if both files exist.
+
 The `defer` attribute lets an external classic script run after HTML parsing is complete.
 
 ## 4. Basic SEO practices
