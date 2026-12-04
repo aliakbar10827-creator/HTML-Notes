@@ -1,6 +1,6 @@
 # HTML Notes
 
-> A structured, beginner-friendly guide to HTML, with clear explanations, code examples, and browser outputs.
+> A structured, beginner-friendly guide to HTML, with clear explanations, code examples, and browser-rendered outputs.
 
 ## Learning roadmap
 
@@ -20,6 +20,6 @@
 | 12 | Metadata, SEO and best practices | [12-metadata-seo-and-best-practices.md](12-metadata-seo-and-best-practices.md) |
 
 ## Note format
-Each topic includes easy explanations, code examples, and an **Output** section describing what the browser displays or does.
+Each topic includes a definition or explanation, a code example, and an **Output** section showing the rendered HTML result. Extra explanations are kept in the topic text or at the end under **Extra Information**, not inside Output.
 
 **Remember:** HTML gives a page structure, CSS styles it, and JavaScript adds behavior.
