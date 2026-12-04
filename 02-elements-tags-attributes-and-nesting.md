@@ -1,0 +1,53 @@
+# 02. HTML Elements, Tags, Attributes and Nesting
+
+## 1. Tags and elements
+A **tag** is markup inside angle brackets. An **element** usually includes an opening tag, content, and a closing tag.
+
+```html
+<p>This is a paragraph.</p>
+```
+- `<p>` is the opening tag.
+- `</p>` is the closing tag.
+- The complete line is a paragraph element.
+
+## 2. Void elements
+Void elements do not wrap content and do not have closing tags. Examples include `<img>`, `<br>`, `<hr>`, `<input>`, and `<meta>`.
+
+## 3. Attributes
+Attributes provide extra information and are written in an element's opening tag.
+
+```html
+<a href="https://example.com">Visit Example</a>
+<img src="photo.jpg" alt="A mountain">
+<p id="intro" class="highlight">Welcome!</p>
+```
+
+| Attribute | Purpose |
+|---|---|
+| `href` | Link destination |
+| `src` | Resource location |
+| `alt` | Text alternative for an image |
+| `id` | Unique identifier in a page |
+| `class` | Reusable name for CSS or JavaScript |
+| `title` | Advisory information |
+
+## 4. Nesting
+Elements can contain other elements. Close them in the reverse order in which they were opened.
+
+```html
+<div>
+  <h2>About me</h2>
+  <p>I am learning <strong>HTML</strong>.</p>
+</div>
+```
+
+## 5. Parent, child and sibling
+- **Parent:** directly contains another element.
+- **Child:** directly inside another element.
+- **Sibling:** shares the same parent with another element.
+
+## 6. Global attributes
+Common global attributes include `id`, `class`, `title`, `lang`, `hidden`, `tabindex`, and `data-*`.
+
+## Best practices
+Use lowercase tag names, quote attribute values, keep IDs unique, and nest elements correctly.
