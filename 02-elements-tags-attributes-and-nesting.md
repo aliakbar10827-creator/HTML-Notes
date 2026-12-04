@@ -12,7 +12,8 @@ A **tag** is markup inside angle brackets. An **element** usually includes an op
 - The complete line is a paragraph element.
 
 ### Output
-The browser displays: This is a paragraph.
+
+<p>This is a paragraph.</p>
 
 ## 2. Void elements
 Void elements do not wrap content and do not have closing tags. Examples include `<img>`, `<br>`, `<hr>`, `<input>`, and `<meta>`.
@@ -27,16 +28,10 @@ Attributes provide extra information and are written in an element's opening tag
 ```
 
 ### Output
-The browser displays a clickable **Visit Example** link and the paragraph **Welcome!**. The image appears if `photo.jpg` exists at that path; otherwise, its alternative text may be shown.
 
-| Attribute | Purpose |
-|---|---|
-| `href` | Link destination |
-| `src` | Resource location |
-| `alt` | Text alternative for an image |
-| `id` | Unique identifier in a page |
-| `class` | Reusable name for CSS or JavaScript |
-| `title` | Advisory information |
+<a href="https://example.com">Visit Example</a>
+
+<p id="intro" class="highlight">Welcome!</p>
 
 ## 4. Nesting
 Elements can contain other elements. Close them in the reverse order in which they were opened.
@@ -49,7 +44,11 @@ Elements can contain other elements. Close them in the reverse order in which th
 ```
 
 ### Output
-The browser displays the heading **About me** and the sentence **I am learning HTML.** The word **HTML** appears in bold.
+
+<div>
+  <h2>About me</h2>
+  <p>I am learning <strong>HTML</strong>.</p>
+</div>
 
 ## 5. Parent, Child and Sibling
 
@@ -65,7 +64,10 @@ A **parent** is an element that directly contains another element.
 ```
 
 ### Output
-The `div` contains the paragraph. So, **div is the parent** of the `p` element.
+
+<div>
+  <p>This is a paragraph.</p>
+</div>
 
 ### B. Child
 A **child** is an element placed directly inside another element.
@@ -78,9 +80,11 @@ A **child** is an element placed directly inside another element.
 ```
 
 ### Output
-. Apple
-. Mango
-The browser displays a bulleted list containing Apple and Mango. Both `li` elements are **children** of the `ul` element.
+
+<ul>
+  <li>Apple</li>
+  <li>Mango</li>
+</ul>
 
 ### C. Sibling
 **Siblings** are elements that have the same parent.
@@ -93,7 +97,11 @@ The browser displays a bulleted list containing Apple and Mango. Both `li` eleme
 ```
 
 ### Output
-The browser displays the heading **My Skills** and the paragraph **I know HTML and CSS.** Both `h2` and `p` have the same `div` parent, so they are **siblings**.
+
+<div>
+  <h2>My Skills</h2>
+  <p>I know HTML and CSS.</p>
+</div>
 
 ### Easy way to remember
 
@@ -136,15 +144,17 @@ The browser displays the heading **My Skills** and the paragraph **I know HTML a
 ```
 
 ### Output
-- The page language is set to English using `lang="en"`.
-- The heading displays **Welcome**. It has an ID, a class, and extra title information.
-- The paragraph is hidden and does not appear on the page.
-- The **View user** button can receive keyboard focus. It also stores the custom value `25` in `data-user-id`.
 
-### Remember
-- An `id` should be unique on a page.
-- A `class` can be used on many elements.
-- `data-*` values are not displayed automatically; JavaScript can read them.
+<h1>Welcome</h1>
+
+<button>View user</button>
+
+## Extra Information
+- The page language is set to English using `lang="en"`.
+- The hidden paragraph does not appear on the page.
+- The button can receive keyboard focus. Its custom data value is not displayed automatically.
+- An `id` should be unique on a page. A `class` can be used on many elements.
+- JavaScript can read custom values through an element's `dataset` property.
 - Use `tabindex` carefully so keyboard navigation stays logical.
 
 ## Good coding habits
