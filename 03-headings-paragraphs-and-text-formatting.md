@@ -10,7 +10,10 @@ HTML has six heading levels: `<h1>` through `<h6>`.
 ```
 
 ### Output
-The browser displays three headings. **Website Title** is the largest, **About** is smaller, and **My Background** is smaller again.
+
+<h1>Website Title</h1>
+<h2>About</h2>
+<h3>My Background</h3>
 
 Use headings to create a logical content hierarchy. Do not choose a heading only because of its default font size; CSS controls appearance.
 
@@ -23,7 +26,9 @@ Use `<p>` for a paragraph.
 ```
 
 ### Output
-Two separate paragraphs appear on the webpage, with normal spacing between them.
+
+<p>HTML gives content a meaningful structure.</p>
+<p>This is another paragraph.</p>
 
 ## 3. Line and thematic breaks
 ```html
@@ -32,7 +37,9 @@ Two separate paragraphs appear on the webpage, with normal spacing between them.
 ```
 
 ### Output
-**First line** and **Second line** appear on separate lines. A horizontal thematic line appears below the paragraph.
+
+<p>First line<br>Second line</p>
+<hr>
 
 - `<br>` inserts a line break within text.
 - `<hr>` represents a thematic break between sections.
@@ -52,7 +59,22 @@ Use CSS margins for spacing instead of adding many `<br>` tags.
 ```
 
 ### Output
-The browser shows important text in bold, emphasized text in italics, highlighted text with a mark, small print in smaller text, removed text with a strike-through, inserted text underlined, and subscript/superscript text in lowered/raised positions.
+
+<strong>Important text</strong>
+
+<em>Emphasized text</em>
+
+<mark>Highlighted text</mark>
+
+<small>Small print</small>
+
+<del>Removed text</del>
+
+<ins>Inserted text</ins>
+
+H<sub>2</sub>O
+
+X<sup>2</sup>
 
 ## 5. Code and quotations
 ```html
@@ -64,7 +86,14 @@ The browser shows important text in bold, emphasized text in italics, highlighte
 ```
 
 ### Output
-The browser displays the `console.log()` text in code styling, the code line in a preformatted block, and the quotation as an indented block.
+
+<p>Use <code>console.log()</code> to print a value.</p>
+
+<pre><code>const greeting = "Hello";</code></pre>
+
+<blockquote>
+  <p>A longer quotation goes here.</p>
+</blockquote>
 
 ## Quick revision
 Use headings for structure, paragraphs for text blocks, and semantic formatting elements to communicate meaning.
