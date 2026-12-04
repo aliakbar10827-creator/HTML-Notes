@@ -16,7 +16,16 @@ A form collects information from users and can send it to a server.
 ```
 
 ### Output
-A form appears with a Full name field, an Email field, and a Send button. The browser checks that required fields are filled and that the email has a valid format before submitting. A working server endpoint is needed to process the submitted data.
+
+<form>
+  <label for="demo-full-name">Full name</label>
+  <input type="text" id="demo-full-name" name="fullName" required>
+
+  <label for="demo-email">Email</label>
+  <input type="email" id="demo-email" name="email" required>
+
+  <button type="button">Send</button>
+</form>
 
 - `action`: destination for submitted data.
 - `method`: commonly `get` or `post`.
@@ -48,7 +57,9 @@ Connect a label to its input using matching `for` and `id` values.
 ```
 
 ### Output
-The browser shows the label **Username** and a text input. Clicking the label focuses the input.
+
+<label for="demo-username">Username</label>
+<input id="demo-username" name="username" type="text">
 
 ## 4. Select and textarea
 ```html
@@ -63,7 +74,15 @@ The browser shows the label **Username** and a text input. Clicking the label fo
 ```
 
 ### Output
-A dropdown lets the user choose Quetta or Karachi. A multi-line text box appears for the message.
+
+<label for="demo-city">City</label>
+<select id="demo-city" name="city">
+  <option value="quetta">Quetta</option>
+  <option value="karachi">Karachi</option>
+</select>
+
+<label for="demo-message">Message</label>
+<textarea id="demo-message" name="message" rows="4"></textarea>
 
 ## 5. Group related controls
 ```html
@@ -75,7 +94,12 @@ A dropdown lets the user choose Quetta or Karachi. A multi-line text box appears
 ```
 
 ### Output
-A bordered group appears with the heading **Choose a contact method** and two radio choices: Email and Phone. Only one option in this group can be selected at a time.
+
+<fieldset>
+  <legend>Choose a contact method</legend>
+  <label><input type="radio" name="demo-contact" value="email"> Email</label>
+  <label><input type="radio" name="demo-contact" value="phone"> Phone</label>
+</fieldset>
 
 ## 6. Validation attributes
 - `required`: value is required.
