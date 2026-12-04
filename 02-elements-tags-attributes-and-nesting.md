@@ -6,9 +6,13 @@ A **tag** is markup inside angle brackets. An **element** usually includes an op
 ```html
 <p>This is a paragraph.</p>
 ```
+
 - `<p>` is the opening tag.
 - `</p>` is the closing tag.
 - The complete line is a paragraph element.
+
+### Output
+The browser displays: This is a paragraph.
 
 ## 2. Void elements
 Void elements do not wrap content and do not have closing tags. Examples include `<img>`, `<br>`, `<hr>`, `<input>`, and `<meta>`.
@@ -21,6 +25,9 @@ Attributes provide extra information and are written in an element's opening tag
 <img src="photo.jpg" alt="A mountain">
 <p id="intro" class="highlight">Welcome!</p>
 ```
+
+### Output
+The browser displays a clickable **Visit Example** link and the paragraph **Welcome!**. The image appears if `photo.jpg` exists at that path; otherwise, its alternative text may be shown.
 
 | Attribute | Purpose |
 |---|---|
@@ -41,6 +48,9 @@ Elements can contain other elements. Close them in the reverse order in which th
 </div>
 ```
 
+### Output
+The browser displays the heading **About me** and the sentence **I am learning HTML.** The word **HTML** appears in bold.
+
 ## 5. Parent, child and sibling
 - **Parent:** directly contains another element.
 - **Child:** directly inside another element.
@@ -49,5 +59,5 @@ Elements can contain other elements. Close them in the reverse order in which th
 ## 6. Global attributes
 Common global attributes include `id`, `class`, `title`, `lang`, `hidden`, `tabindex`, and `data-*`.
 
-## Best practices
+## Good coding habits
 Use lowercase tag names, quote attribute values, keep IDs unique, and nest elements correctly.
