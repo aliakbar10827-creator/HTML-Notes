@@ -12,7 +12,12 @@ Use `<ul>` when item order does not matter.
 ```
 
 ### Output
-A bulleted list appears with Apple, Mango, and Banana.
+
+<ul>
+  <li>Apple</li>
+  <li>Mango</li>
+  <li>Banana</li>
+</ul>
 
 ## 2. Ordered lists
 Use `<ol>` when sequence matters.
@@ -26,7 +31,12 @@ Use `<ol>` when sequence matters.
 ```
 
 ### Output
-A numbered list appears in this order: 1. Open your editor, 2. Write HTML, 3. Save the file.
+
+<ol>
+  <li>Open your editor</li>
+  <li>Write HTML</li>
+  <li>Save the file</li>
+</ol>
 
 ## 3. Description lists
 ```html
@@ -39,7 +49,13 @@ A numbered list appears in this order: 1. Open your editor, 2. Write HTML, 3. Sa
 ```
 
 ### Output
-The browser displays HTML and CSS as terms, with their descriptions underneath.
+
+<dl>
+  <dt>HTML</dt>
+  <dd>Structures webpage content.</dd>
+  <dt>CSS</dt>
+  <dd>Styles webpage content.</dd>
+</dl>
 
 ## 4. Tables
 Use tables for tabular data, not for page layout.
@@ -58,7 +74,17 @@ Use tables for tabular data, not for page layout.
 ```
 
 ### Output
-A table titled **Student marks** appears with two columns, Name and Marks. It shows Ali — 90 and Sara — 95.
+
+<table>
+  <caption>Student marks</caption>
+  <thead>
+    <tr><th scope="col">Name</th><th scope="col">Marks</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Ali</td><td>90</td></tr>
+    <tr><td>Sara</td><td>95</td></tr>
+  </tbody>
+</table>
 
 ## 5. Table elements
 - `<table>`: table container.
