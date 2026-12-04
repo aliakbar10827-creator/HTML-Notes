@@ -42,7 +42,24 @@ Semantic HTML uses elements that describe the purpose of their content. It makes
 ```
 
 ### Output
-The page has a header with the **My Website** heading and navigation links, a main area containing the **Welcome** article and related information, and a footer at the bottom.
+
+<header>
+  <h1>My Website</h1>
+  <nav aria-label="Main navigation">
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+  </nav>
+</header>
+<main>
+  <article>
+    <h2>Welcome</h2>
+    <p>This is the main article.</p>
+  </article>
+  <aside>Related information</aside>
+</main>
+<footer>
+  <p>Website information</p>
+</footer>
 
 ## 4. Semantic and generic elements
 - `<div>` is a generic block container.
