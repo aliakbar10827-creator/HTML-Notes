@@ -16,6 +16,10 @@
 ```html
 <button data-product-id="42">View product</button>
 ```
+
+### Output
+The browser displays a button labeled **View product**. The value 42 is stored as custom data for scripts and is not shown automatically.
+
 JavaScript can read custom data through an element's `dataset` property.
 
 ## 3. Accessibility basics
@@ -41,10 +45,13 @@ ARIA can provide accessibility information when native HTML does not provide wha
 </button>
 ```
 
+### Output
+The page shows a navigation area with a Home link and a Menu button. ARIA labels provide extra information to assistive technology; they do not create visible design or menu behavior by themselves.
+
 Prefer native HTML first. ARIA does not automatically add keyboard behavior or make an incorrectly built control accessible.
 
 ## 5. Keyboard access
 Use real links for navigation and real buttons for actions. Ensure interactive controls can be reached and operated using a keyboard.
 
-### Remember
+## Remember
 Accessibility should be part of the page design from the beginning.
