@@ -14,7 +14,8 @@ Metadata is information about a webpage. It is placed inside the `<head>` elemen
 ```
 
 ### Output
-The browser tab shows **HTML Notes for Beginners**. The description is page metadata and is not displayed as normal webpage text. The linked CSS file styles the page if it exists.
+
+<text>HTML Notes for Beginners</text>
 
 ## 2. Important metadata
 - Character encoding helps display text correctly.
@@ -29,9 +30,8 @@ The browser tab shows **HTML Notes for Beginners**. The description is page meta
 ```
 
 ### Output
-The browser loads the external stylesheet to style the page. It downloads the JavaScript file and runs the deferred script after HTML parsing is complete, if both files exist.
 
-The `defer` attribute lets an external classic script run after HTML parsing is complete.
+<text>No visible page content is created by these two tags.</text>
 
 ## 4. Basic SEO practices
 - Give each page a unique, descriptive title.
@@ -41,8 +41,6 @@ The `defer` attribute lets an external classic script run after HTML parsing is 
 - Use semantic elements.
 - Make pages mobile-friendly and fast.
 - Avoid duplicate or misleading content.
-
-SEO is not guaranteed by one tag. Helpful content, accessibility, performance, and clear structure all matter.
 
 ## 5. HTML best-practice checklist
 - [ ] Start with `<!DOCTYPE html>`.
@@ -57,5 +55,9 @@ SEO is not guaranteed by one tag. Helpful content, accessibility, performance, a
 - [ ] Format code consistently.
 - [ ] Test the page in a browser.
 
-## Final reminder
-Write meaningful HTML first. Use CSS for design and JavaScript for behavior.
+## Extra Information
+SEO is not guaranteed by one tag. Helpful content, accessibility, performance, and clear structure all matter.
+
+The `defer` attribute lets an external classic script run after HTML parsing is complete.
+
+**Final reminder:** Write meaningful HTML first. Use CSS for design and JavaScript for behavior.
