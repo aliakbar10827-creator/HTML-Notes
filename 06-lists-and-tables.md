@@ -11,6 +11,9 @@ Use `<ul>` when item order does not matter.
 </ul>
 ```
 
+### Output
+A bulleted list appears with Apple, Mango, and Banana.
+
 ## 2. Ordered lists
 Use `<ol>` when sequence matters.
 
@@ -22,6 +25,9 @@ Use `<ol>` when sequence matters.
 </ol>
 ```
 
+### Output
+A numbered list appears in this order: 1. Open your editor, 2. Write HTML, 3. Save the file.
+
 ## 3. Description lists
 ```html
 <dl>
@@ -31,6 +37,9 @@ Use `<ol>` when sequence matters.
   <dd>Styles webpage content.</dd>
 </dl>
 ```
+
+### Output
+The browser displays HTML and CSS as terms, with their descriptions underneath.
 
 ## 4. Tables
 Use tables for tabular data, not for page layout.
@@ -48,6 +57,9 @@ Use tables for tabular data, not for page layout.
 </table>
 ```
 
+### Output
+A table titled **Student marks** appears with two columns, Name and Marks. It shows Ali — 90 and Sara — 95.
+
 ## 5. Table elements
 - `<table>`: table container.
 - `<caption>`: table title or description.
@@ -60,5 +72,5 @@ Use tables for tabular data, not for page layout.
 
 Use `scope="col"` or `scope="row"` to clarify header relationships.
 
-## Best practices
+## Good coding habits
 Add captions, use proper header cells, and keep tables simple and readable on small screens.
