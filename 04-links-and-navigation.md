@@ -8,24 +8,30 @@ The `<a>` element creates a hyperlink. Its `href` attribute specifies the destin
 ```
 
 ### Output
-The words **Visit Example** appear as a clickable link. Clicking it opens the example.com website.
+
+<a href="https://example.com">Visit Example</a>
 
 ## 2. Different link destinations
 ```html
-<!-- Another page -->
 <a href="about.html">About</a>
 
-<!-- A section on the same page -->
 <a href="#contact">Go to Contact</a>
 <section id="contact"><h2>Contact</h2></section>
 
-<!-- Email and telephone -->
 <a href="mailto:hello@example.com">Send email</a>
 <a href="tel:+1234567890">Call us</a>
 ```
 
 ### Output
-The page shows four links: **About**, **Go to Contact**, **Send email**, and **Call us**. They open the linked page, jump to the Contact section, open an email app, or start a phone-call action when supported.
+
+<a href="about.html">About</a>
+
+<a href="#contact">Go to Contact</a>
+<section id="contact"><h2>Contact</h2></section>
+
+<a href="mailto:hello@example.com">Send email</a>
+
+<a href="tel:+1234567890">Call us</a>
 
 ## 3. Open in a new tab
 ```html
@@ -35,7 +41,8 @@ The page shows four links: **About**, **Go to Contact**, **Send email**, and **C
 ```
 
 ### Output
-Clicking the link opens example.com in a new browser tab.
+
+<a href="https://example.com" target="_blank" rel="noopener noreferrer">Open Example in a new tab</a>
 
 Use `rel="noopener noreferrer"` with `target="_blank"` as a safe default.
 
@@ -51,7 +58,12 @@ Use `<nav>` to group major navigation links.
 ```
 
 ### Output
-A navigation area displays three clickable links: **Home**, **About**, and **Contact**.
+
+<nav aria-label="Main navigation">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
 
 ## 5. Useful attributes
 - `href`: destination.
