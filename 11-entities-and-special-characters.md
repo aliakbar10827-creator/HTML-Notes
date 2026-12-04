@@ -26,12 +26,19 @@ Characters can also be written using decimal or hexadecimal references.
 ```
 
 ### Output
-The first paragraph displays **© 2026 Example**. The second displays the 😀 emoji when the browser supports that character.
+
+<p>© 2026 Example</p>
+<p>😀</p>
 
 ## 4. Why use entities?
 - To display reserved HTML characters.
 - To represent characters that are difficult to type.
 - To display symbols using character references.
+
+### Output
+
+<p>&lt; &gt; &amp; &quot; &apos;</p>
+<p>© ® ™</p>
 
 ## 5. UTF-8 encoding
 For most modern webpages, include this in the document head:
@@ -40,7 +47,5 @@ For most modern webpages, include this in the document head:
 <meta charset="UTF-8">
 ```
 
-### Output
-The browser uses UTF-8 character encoding to display a wide range of letters and symbols correctly.
-
-UTF-8 supports characters from many writing systems and is the recommended default for modern HTML documents.
+## Extra Information
+UTF-8 supports characters from many writing systems and is the recommended default for modern HTML documents. The charset declaration is metadata, so it does not appear as visible page content.
