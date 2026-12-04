@@ -78,7 +78,7 @@ ARIA can provide accessibility information when native HTML does not provide wha
   <a href="/">Home</a>
 </nav>
 
-<button>Menu</button>
+<button aria-expanded="false" aria-controls="menu">Menu</button>
 
 ## 5. Keyboard access
 
@@ -87,11 +87,11 @@ Use real links for navigation and real buttons for actions. Ensure interactive c
 ## Extra Information
 
 - The document language is set to English by `lang="en"`.
-- The heading has an ID, a class, and a title. The hidden paragraph does not appear in the browser.
+- The hidden paragraph does not appear in the browser.
 - The `View product` button stores the custom product ID `42`. The value is not displayed automatically.
 - Use a different `id` for each element that needs an ID on the same page. The same `class` can be used on many elements.
 - The `title` attribute can provide extra information, but it should not replace visible instructions or accessible labels.
-- Use `tabindex="0"` to make a non-interactive element focusable only when there is a good reason. Prefer native buttons and links for interactive actions.
+- Prefer native buttons and links for interactive actions.
 - JavaScript can read custom data through an element's `dataset` property.
 - ARIA labels provide extra information to assistive technology. They do not create visible design or menu behavior by themselves.
 - Prefer native HTML first. ARIA does not automatically add keyboard behavior or make an incorrectly built control accessible.
