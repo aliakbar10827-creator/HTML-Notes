@@ -41,6 +41,9 @@ Semantic HTML uses elements that describe the purpose of their content. It makes
 </body>
 ```
 
+### Output
+The page has a header with the **My Website** heading and navigation links, a main area containing the **Welcome** article and related information, and a footer at the bottom.
+
 ## 4. Semantic and generic elements
 - `<div>` is a generic block container.
 - `<span>` is a generic inline container.
